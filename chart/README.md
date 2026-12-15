@@ -1,6 +1,6 @@
 # cap-operator
 
-![Version: 0.39.0](https://img.shields.io/badge/Version-0.39.0-informational?style=flat-square) ![AppVersion: 0.39.0](https://img.shields.io/badge/AppVersion-0.39.0-informational?style=flat-square)
+![Version: 0.40.0](https://img.shields.io/badge/Version-0.40.0-informational?style=flat-square) ![AppVersion: 0.40.0](https://img.shields.io/badge/AppVersion-0.40.0-informational?style=flat-square)
 
 Helm chart to deploy CAP Operator https://sap.github.io/cap-operator/
 
@@ -126,4 +126,3 @@ Helm chart to deploy CAP Operator https://sap.github.io/cap-operator/
 | webhook.certificateConfig.certManager.issuerGroup | string | `""` | Issuer group |
 | webhook.certificateConfig.certManager.issuerKind | string | `""` | Issuer kind |
 | webhook.certificateConfig.certManager.issuerName | string | `""` | Issuer name |
-
